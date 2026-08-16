@@ -1,0 +1,341 @@
+# TempoVid – Privacy Policy
+
+**Effective date: August 16, 2026**
+**Last updated: August 16, 2026**
+
+TempoVid – Video Speed Controller ("TempoVid", "the extension", "we", "our", or "us") is a Chrome browser extension developed and provided by TinySharp.
+
+This Privacy Policy explains what information TempoVid processes, how that information is used, where it is stored, and the choices available to users.
+
+TempoVid is designed with privacy in mind. The extension does not require an account, does not include advertising or analytics, and does not send browsing activity or extension preferences to our servers.
+
+## 1. What TempoVid Does
+
+TempoVid allows users to control the playback speed of HTML5 videos in the browser.
+
+Its features include:
+
+* Changing video playback speed
+* Selecting predefined playback speeds
+* Increasing or decreasing speed in smaller steps
+* Resetting playback to normal speed
+* Using keyboard shortcuts
+* Displaying an optional floating video controller
+* Remembering playback preferences
+* Remembering preferred speed for individual websites
+* Automatically activating on video pages when Automatic mode is enabled
+
+All extension functionality is related to controlling HTML5 video playback.
+
+## 2. Information Processed by TempoVid
+
+TempoVid processes only the information necessary to provide its video playback features.
+
+### Extension Preferences
+
+TempoVid may locally store settings such as:
+
+* Preferred playback speed
+* Last selected playback speed
+* Whether Automatic mode is enabled
+* Whether the floating controller is enabled
+* Floating controller position
+* Keyboard shortcut preferences
+* Whether per-site speed memory is enabled
+* Other settings required to preserve the user's chosen TempoVid configuration
+
+These settings are stored using Chrome's local extension storage.
+
+They are not transmitted to TinySharp servers.
+
+### Per-Site Speed Preferences
+
+If the user enables the **Remember for this site** feature, TempoVid may locally store:
+
+* The hostname of the website
+* The preferred playback speed associated with that hostname
+
+For example, TempoVid may locally remember that a user prefers a particular playback speed when visiting a specific video website.
+
+This information is used exclusively to restore the user's preferred playback speed when the user returns to that website.
+
+Per-site information remains stored locally in the user's browser and is not transmitted to TinySharp or third parties.
+
+TempoVid does not create a remote browsing history database and does not send visited website information to our servers.
+
+## 3. Website Access
+
+TempoVid needs access to webpages where the user wants to control HTML5 video playback.
+
+When the user manually activates TempoVid, the extension may use temporary access to the active browser tab to:
+
+* Detect HTML5 video elements
+* Change the video's playback rate
+* Display the floating controller
+* Respond to TempoVid keyboard commands
+
+TempoVid also offers an optional **Automatic mode**.
+
+If the user enables Automatic mode, Chrome may request permission for TempoVid to operate automatically on supported webpages.
+
+This access is used only to detect and control HTML5 video elements and provide TempoVid functionality.
+
+TempoVid does not use website access to collect page content for advertising, profiling, analytics, or unrelated purposes.
+
+## 4. Website Content
+
+TempoVid interacts technically with HTML5 video elements present on webpages so that it can change their playback speed.
+
+TempoVid does not collect, upload, save, transmit, or sell:
+
+* Videos
+* Images
+* Page text
+* Audio
+* Links
+* Form contents
+* Messages
+* Passwords
+* Payment information
+
+The extension only interacts with webpage elements necessary to provide its video playback controls.
+
+## 5. Keyboard Shortcuts
+
+TempoVid supports keyboard shortcuts for actions such as:
+
+* Slowing playback
+* Increasing playback speed
+* Resetting playback speed
+* Showing or hiding the floating controller
+
+TempoVid does not record or store general keyboard activity.
+
+It does not operate as a keylogger.
+
+The extension responds only to supported shortcut commands required to control TempoVid functionality.
+
+Keyboard input is not transmitted to TinySharp or any third party.
+
+## 6. Data Stored Locally
+
+TempoVid uses Chrome's extension storage to preserve user preferences.
+
+Locally stored information may include:
+
+* Playback settings
+* User interface preferences
+* Per-site playback speed preferences
+* Feature configuration
+* Extension usage state required for features such as onboarding or one-time prompts
+
+This information remains within the user's Chrome browser profile unless the user or browser removes it.
+
+TempoVid does not operate a cloud database containing these preferences.
+
+## 7. Personal Information
+
+TempoVid does not require users to create an account.
+
+The extension does not collect through its normal operation:
+
+* Names
+* Postal addresses
+* Phone numbers
+* Dates of birth
+* Government identification numbers
+* Account passwords
+* Authentication credentials
+* Financial information
+* Health information
+* Precise location information
+
+If a user voluntarily contacts TinySharp by email, we may receive the email address and information included in that message.
+
+This information is provided voluntarily outside the normal operation of the extension and is used only to communicate with the user, provide support, investigate reported problems, or consider feature suggestions.
+
+## 8. Analytics and Tracking
+
+TempoVid does not include third-party analytics services.
+
+TempoVid does not use the extension to:
+
+* Track users across websites
+* Build advertising profiles
+* Measure browsing behavior for advertising
+* Sell browsing information
+* Perform behavioral advertising
+* Create marketing profiles
+* Fingerprint users
+* Monitor general browser activity
+
+There are no advertising SDKs or tracking libraries included in the extension.
+
+## 9. Advertising
+
+TempoVid does not display third-party advertising.
+
+User data is not used for advertising purposes.
+
+TempoVid does not sell advertising access based on browsing activity or extension usage.
+
+## 10. Sale or Transfer of User Data
+
+TinySharp does not sell user data collected or processed by TempoVid.
+
+TempoVid does not transfer user data to third parties for:
+
+* Advertising
+* Data brokerage
+* Profiling
+* Creditworthiness
+* Lending decisions
+* Unrelated marketing purposes
+
+Data processed by the extension is used only for functionality directly related to TempoVid's single purpose: controlling HTML5 video playback.
+
+## 11. Remote Code
+
+TempoVid does not execute remotely hosted JavaScript or WebAssembly.
+
+The executable code required for the extension's functionality is included within the extension package distributed through the Chrome Web Store.
+
+TempoVid does not:
+
+* Download executable JavaScript from external servers
+* Execute remotely hosted scripts
+* Load remote JavaScript modules
+* Execute code through `eval()`
+* Download remote WebAssembly for execution
+
+## 12. Third-Party Services
+
+TempoVid does not require a third-party API or external processing service to control video playback.
+
+The core extension functionality operates locally in the user's browser.
+
+TempoVid may include links to TinySharp websites for purposes such as:
+
+* Support
+* Feature requests
+* Privacy information
+* User feedback
+
+Visiting an external website is separate from the extension's local operation and may be governed by the privacy practices applicable to that website.
+
+## 13. Uninstall Feedback
+
+When TempoVid is uninstalled, Chrome may open a TinySharp webpage intended to provide support or allow optional feedback about the uninstall experience.
+
+Providing feedback is optional.
+
+TempoVid itself does not transmit browsing history, playback history, locally stored website preferences, or other extension data as part of the uninstall process.
+
+If a user voluntarily submits information through an external feedback form, the information provided by the user may be processed for support and product-improvement purposes.
+
+## 14. Review Requests
+
+TempoVid may occasionally display a non-incentivized request asking users whether they would like to leave an honest review or provide feedback.
+
+TempoVid does not:
+
+* Require a positive review
+* Provide rewards for reviews
+* Restrict functionality based on reviews
+* Automatically submit reviews
+* Collect the contents of Chrome Web Store reviews
+
+Opening the Chrome Web Store review page is always optional.
+
+## 15. Data Retention
+
+TempoVid does not maintain a remote database containing extension preferences or browsing information.
+
+Locally stored extension data remains in the browser according to Chrome's extension storage behavior.
+
+Users can remove locally stored TempoVid information by removing the extension or clearing the extension's stored data through browser controls where available.
+
+Information voluntarily provided through support communications may be retained only as reasonably necessary to:
+
+* Respond to the request
+* Provide technical support
+* Investigate bugs
+* Prevent abuse
+* Maintain relevant support records
+
+## 16. Data Security
+
+TempoVid is designed to minimize access to user information and use only the permissions required for its functionality.
+
+Extension functionality and preferences are primarily processed locally in the browser.
+
+No system can guarantee absolute security, but we aim to minimize privacy and security risks by avoiding unnecessary data collection, remote processing, tracking, and third-party services.
+
+## 17. Chrome Web Store Limited Use
+
+TempoVid's use of information obtained through Chrome APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.
+
+Information accessed through Chrome APIs is used only to provide or improve the extension's user-facing video playback functionality.
+
+TempoVid does not use or transfer Chrome API data for advertising, user profiling, data brokerage, creditworthiness, lending, or purposes unrelated to the extension's single purpose.
+
+## 18. Children's Privacy
+
+TempoVid is a general-purpose browser utility and is not specifically directed toward children.
+
+TempoVid does not knowingly collect personal information from children through the extension.
+
+Because TempoVid does not require registration and does not operate a user-account database, we do not intentionally maintain personal profiles of users, including children.
+
+## 19. User Choices
+
+Users control TempoVid's optional features.
+
+Users may:
+
+* Enable or disable Automatic mode
+* Enable or disable per-site speed memory
+* Enable or disable the floating controller
+* Change playback preferences
+* Modify supported shortcut settings
+* Remove the extension at any time
+
+Disabling optional functionality limits the processing associated with that feature.
+
+## 20. Changes to This Privacy Policy
+
+We may update this Privacy Policy when TempoVid's functionality, privacy practices, or applicable requirements change.
+
+If a future version of TempoVid materially changes how user data is collected, used, transmitted, or shared, the Privacy Policy will be updated accordingly and any additional disclosures or consent required by applicable Chrome Web Store policies will be provided.
+
+The effective date at the top of this page indicates when this Privacy Policy was last updated.
+
+## 21. Contact
+
+For questions about this Privacy Policy, technical support, privacy concerns, or feature suggestions, contact:
+
+**TinySharp**
+**Email:** [support@tinysharp.com](mailto:support@tinysharp.com)
+
+**Product:** TempoVid – Video Speed Controller
+
+## Summary
+
+TempoVid is designed to provide video playback speed control with minimal data processing.
+
+In summary:
+
+* No account is required
+* No advertising is included
+* No third-party analytics are included
+* No browsing data is sent to TinySharp
+* No extension preferences are sent to TinySharp
+* Per-site speed preferences are stored locally
+* Website hostnames used for per-site memory remain local
+* Keyboard activity is not logged
+* Website content is not collected
+* User data is not sold
+* Remote executable code is not used
+* Core functionality runs locally in the browser
+
+TempoVid processes only the information necessary to provide its video playback controls and user-selected preferences.
